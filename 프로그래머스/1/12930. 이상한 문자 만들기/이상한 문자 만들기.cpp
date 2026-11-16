@@ -12,7 +12,7 @@ string solution(string s) {
         if(s[i]==' '){
             index=0;
         }
-        else{
+        else {
             if(index%2==0){
                 if('a'<=s[i]&&s[i]<='z')
                     s[i]=toupper(s[i]);

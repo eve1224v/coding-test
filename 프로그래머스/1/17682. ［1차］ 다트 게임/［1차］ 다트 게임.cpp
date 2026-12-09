@@ -18,6 +18,10 @@ using namespace std;
     # -> 해당 점수만 마이너스
     ** -> 점수 4배 (중첩됨)
     *# -> 점수 -2배
+    
+    <풀이>
+    숫자+(S/D/T) 조합 계산 후 벡터에 넣고
+    *이나 # 나오면 벡터 값(마지막 값 or 마지막 값, 끝에서 두번째 값)에 x2 or x(-1) 적용
 */
 
 int solution(string dartResult) {
@@ -27,7 +31,7 @@ int solution(string dartResult) {
     
     for(char c : dartResult){
         if(isdigit(c)){
-            num = num * 10 + (c - '0');
+            num = num * 10 + (c - '0'); //문자->숫자
         }
         else if(c=='S'){
             score.push_back(pow(num,1));

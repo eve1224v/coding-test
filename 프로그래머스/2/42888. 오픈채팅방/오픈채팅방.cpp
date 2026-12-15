@@ -7,12 +7,8 @@ using namespace std;
 
 /*
     Enter/Leave/Change
-    
-    Enter uid1234 Muzi 
-    Enter uid4567 Prodo
-    Leave uid1234
-    Enter uid1234 Prodo
-    Change uid4567 Ryan
+    record 순회하면서 공백 기준으로 분리해서 vector에 집어넣음(sstream)
+    Enter/Change -> map에 넣음(덮어쓰기 가능)
 */
 
 vector<string> solution(vector<string> record) {
